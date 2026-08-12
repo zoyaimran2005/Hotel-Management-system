@@ -1,7 +1,4 @@
-//group members:
-//zoya imran F2023266621
-//minahil mehmood F2023266613
-//alishba haider F2023266626
+
 //project name: hotel managment system
 #include <iostream>
 #include <string> 
